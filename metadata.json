@@ -1,0 +1,5 @@
+{
+  "name": "Coffee Shop Orders",
+  "description": "Small Coffee Shop Order Manager backed by Supabase for daily sales, menu management, orders, customers, and sales reporting.",
+  "requestFramePermissions": []
+}
